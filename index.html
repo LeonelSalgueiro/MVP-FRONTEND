@@ -1,11 +1,19 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <title>Agenda Virtual</title>
+    <link rel="stylesheet" href="copia.css">
 </head>
 <body>
-  
+    <form id="lembretes-form">
+      <h1>Post-it Virtual</h1>
+        <input type="text" id="titulo" placeholder="Título" required>
+        <input type="date" id="data" required>
+        <textarea id="descricao" placeholder="Descrição (opcional)" rows="4" cols="50"></textarea>
+        <button type="submit">Adicionar</button>
+    </form>
+    <ul id="lembretes-list"></ul>
+    <script src="copia.js"></script>
 </body>
 </html>
